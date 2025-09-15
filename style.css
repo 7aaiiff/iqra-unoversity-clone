@@ -1,0 +1,183 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    border: border-box;
+}
+body {
+    background-image: url(main-campus-hero.jpg);
+    background-size: cover;
+}
+                                                     /* navbar */
+.navbar {
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.navbar-logo{
+    width: 150px;
+    justify-content: flex-end;
+    position:relative;
+    left: 120px;
+}
+.IUlogo {
+    background-image: url("IU-Logo.png");
+    background-size: contain; 
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 70px;  
+    width: 255px;  
+}
+
+.icons {
+    margin-left: 400px;
+    height: 70px;
+    width: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    font-size: 2rem;
+}
+.book {
+    margin-left: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 42px;
+    width: 42px;
+    font-size: 1rem;
+    color: white;
+    background-color:#01539C;
+}
+.search-icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 42px;
+    width: 42px;
+    font-size: 1rem;
+    color: white;
+    background-color: #01539C;
+}    
+.bars{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 42px;
+    width: 42px;
+    font-size: 1rem;
+    color: white;
+    background-color: #01539C;
+
+}
+.apply-btn {
+    background-color: #FFCD2A;
+    color: #143765;
+    border: none;
+    border-radius: 10px;
+    width: 150px;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 700px;
+    padding: 10px;
+    position: relative;
+    left: 50px;
+     font-weight: 700;
+}
+.apply-btn:hover {
+    background-color:#e8ba26;
+    color: #102e54;
+    cursor: pointer;
+}
+.apply-btn:active{
+    background-color: #fdc91f;
+    color: #133d73;
+}
+
+                                                /* hero-area */
+section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 600px;
+    width: 100%;
+}
+.hero-area {
+    margin-left: 100px;
+    width: 50%;
+    height: 400px;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+#main-heading {
+    font-size: 3.5rem;
+    color: white;
+}
+#subheading {
+    font-size: 1.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+#apply-btn2 {
+    height: 80px;
+    width: 250px;
+    color: black;
+    border: none;
+    border-radius: 10px;
+    background-color: #FFCD2A;
+    color: #143765;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+#apply-btn2:hover {
+    background-color:#e8ba26;
+    color: #102e54;
+     cursor: pointer;
+}
+#apply-btn2:active{
+    background-color: #fdc91f;
+    color: #133d73;
+}
+.girl-img {
+    width: 700px;
+    height: 700px;
+    background-repeat: no-repeat;
+    background-image: url("IU-girl.png");
+    background-size: contain; 
+    position: relative;
+    bottom: 30px;
+    right: 20px;
+}
+                                              /* main area boxes */
+.boxes {
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+    position: relative;
+    bottom: 60px;
+}
+.box {
+    height: 80px;
+    width: 200px;
+    background-color: #01539C;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    z-index: 1;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 20px 25px;
+    font-size: 2rem;
+}
+.box:hover {
+    background-color: #014080;
+    cursor: pointer;
+}
+
